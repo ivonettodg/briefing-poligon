@@ -1,0 +1,5 @@
+{
+  "name": "Poligon Interactive Briefing",
+  "description": "An interactive, multi-step wizard briefing application for Poligon Comunicação, featuring a modern UI, archetype selection, and an admin dashboard.",
+  "requestFramePermissions": []
+}
